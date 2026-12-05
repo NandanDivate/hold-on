@@ -84,4 +84,4 @@ Nothing you paste or upload is stored by HOLD ON—there is no database, no user
 
 ![RED scam verdict screenshot](docs/screenshot-red.jpg)
 
-![GREEN safe verdict screenshot](docs/screenshot-green.png)
+![GREEN safe verdict screenshot](docs/screenshot-green.jpg)
