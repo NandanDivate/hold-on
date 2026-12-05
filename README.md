@@ -1,6 +1,6 @@
 # HOLD ON
 
-**An anti-scam pause button for elderly and non-technical Indian users: paste a scary message, call script, or screenshot to see if it is a scam before you reply, click, or pay.**
+**A mobile-first, ultra-user-friendly anti-scam pause button built so anyone—including elderly and non-technical Indian users—can check a scary message, call script, or screenshot before replying, clicking, or paying.**
 
 Live demo: https://hold-on-one.vercel.app/
 
@@ -19,8 +19,9 @@ Most scams succeed in the first few minutes—the "hook" stage—using sudden fe
 
 ## Design Choices for Scared Users
 
+- **Mobile-first & built for everyone**: Designed from the ground up for phones (`max-width: 640px`, single-column flow) with zero sign-up, zero clutter, and plain-English labels so anyone can use it in seconds—even under stress.
 - **Huge verdict banner**: Full-width high-contrast banner (`STOP. THIS IS A SCAM.`, `BE CAREFUL. CHECK FIRST.`, `LOOKS SAFE.`) with a `28px+` headline and confidence percentage.
-- **20px+ readable text & 56px+ buttons**: Mobile-first single-column layout (`max-width: 640px`), high-contrast colors, zero jargon, and large tap targets.
+- **20px+ readable text & 56px+ buttons**: High-contrast colors, zero jargon, and large tap targets that are effortless to read and press on any screen.
 - **3 steps max (`Do this now`)**: Short, numbered actions instead of walls of text.
 - **Caller script (`Say this to the caller`)**: One plain-English sentence to read aloud or reply, with a one-tap `Copy` button.
 - **Expandable tactic chips (`How they are pressuring you`)**: Tapping a chip reveals a plain-English explanation of the scammer's trick; `Why we think so` stays collapsed by default.
